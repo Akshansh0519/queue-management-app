@@ -1,16 +1,84 @@
-# React + Vite
+# 🚦 Queue Management Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, minimal, and responsive **Queue Management System** built with **React** and **Tailwind CSS**.  
+Designed to manage customer flow efficiently with clear status transitions and a polished UI.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+- ➕ Add customers to a live queue
+- 🔄 Progress customer status:
+  - **Waiting → Ongoing → Completed**
+- 🗑 Remove customers at any stage
+- 📊 Real-time queue statistics
+- 🎨 Clean, dark-themed, production-ready UI
+- 📱 Fully responsive (desktop & mobile)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React** (Functional Components + Hooks)
+- **Tailwind CSS** (utility-first styling)
+- **React Icons**
+- **Vite** (or CRA, depending on setup)
+
+---
+
+
+---
+
+## ⚙️ How It Works
+
+1. Enter a **customer name**
+2. Select a **service type**
+3. Click **Add Customer**
+4. Customers appear in the queue with a default status of **Waiting**
+5. Status transitions:
+   - `Waiting` → `Ongoing`
+   - `Ongoing` → `Completed`
+6. Completed or unwanted entries can be removed anytime
+
+All state management is handled locally using React’s `useState`.
+
+---
+
+## 🚀 Getting Started
+
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/Akshansh0519/queue-management-app.git
+cd queue-management-app
+npm install
+npm run dev
+Open http://localhost:XXXX in your browser.
+```
+
+
+## Use Cases
+
+Service centers
+Banks & offices
+Clinics & hospitals
+Help desks
+Learning/demo projects for React state management
+
+
+### Possible Enhancements
+
+Persistent storage (LocalStorage / Backend)
+Authentication & role-based access
+Drag-and-drop queue ordering
+Analytics dashboard
+Light/Dark mode toggle
+REST API / Firebase integration
+
+## License
+This project is open-source and available under the MIT License.
+
+### 👤 Author
+
+Built with ❤️ using React & Tailwind CSS.
+Feel free to fork, improve, and use it in your own projects.
+⭐ If you like this project, consider giving it a star!
